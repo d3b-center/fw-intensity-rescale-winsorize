@@ -2,7 +2,6 @@
 import logging
 import os
 
-from fw_core_client import CoreClient
 from flywheel_gear_toolkit import GearToolkitContext
 import flywheel
 import nibabel as nib

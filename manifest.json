@@ -14,12 +14,12 @@
     },
     "gear-builder": {
       "category": "utility",
-      "image": "chop.flywheel.io/d3b-intensity-rescale-winsorize:0.0.2"
+      "image": "chop.flywheel.io/d3b-intensity-rescale-winsorize:0.0.3"
     }
   },
   "environment": {
     "PATH": "/opt/poetry/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
-    "PYTHON_VERSION": "3.9.7",
+    "PYTHON_VERSION": "3.12",
     "PIP_NO_CACHE_DIR": "0",
     "POETRY_HOME": "/opt/poetry",
     "POETRY_VERSION": "1.1.11",
@@ -43,5 +43,5 @@
   "maintainer": "D3b-TIRU <flywheel@d3b.center>",
   "name": "d3b-intensity-rescale-winsorize",
   "source": "https://github.com/d3b-center/fw-intensity-rescale-winsorize", 
-  "version": "0.0.2"
+  "version": "0.0.3"
 }
