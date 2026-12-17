@@ -11,9 +11,6 @@ RUN poetry install --only main --no-root
 COPY run.py manifest.json README.md $FLYWHEEL/
 COPY fw_gear_intensity_rescale_winsorize ${FLYWHEEL}/fw_gear_intensity_rescale_winsorize 
 
-# Installing the current project (most likely to change, above install is cached)
-RUN poetry install --only main
-
 # Configure entrypoint
 RUN chmod a+x $FLYWHEEL/run.py
 ENTRYPOINT ["poetry","run","python","/flywheel/v0/run.py"]
