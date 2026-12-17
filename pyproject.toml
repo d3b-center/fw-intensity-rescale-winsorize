@@ -12,13 +12,12 @@ keywords = [
 repository = "https://github.com/d3b-center/fw-intensity-rescale-winsorize"
 
 [tool.poetry.dependencies]
-python = "^3.9"
-flywheel-gear-toolkit = "^0.5"
-fw-core-client = "^1.0.2"
+python = "^3.12"
+flywheel-gear-toolkit = "^0.6.22"
 fw-file = "^1.0.3"
-flywheel-sdk = "^16.16.7"
-numpy = "1.23.5"
-nibabel = "3.2.1"
+flywheel-sdk = "^23.0.0"
+numpy = "^1.26"
+nibabel = "^5.2"
 
 [build-system]
 requires = ["poetry>=0.12"]
